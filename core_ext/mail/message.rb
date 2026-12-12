@@ -14,7 +14,7 @@ module YourPlatformMailMessageExtensions
 
   # This method overrides the original delivery method in order to
   # handle cases where the message cannot be delivered. In those
-  # cases, the email adress is marked as 'invalid'.
+  # cases, the email address is marked as 'invalid'.
   #
   # Also make sure to only deliver emails to users with accounts.
   #
